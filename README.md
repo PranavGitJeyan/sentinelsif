@@ -1,4 +1,15 @@
-# SentinelSIF: AI/NLP Safety Precursor Intelligence System
+# SentinelSIF | Detecting serious incident precursors
+
+Can a near-miss report reveal a risk of serious injury or fatality? This prototype explores that question with a text classifier, Gemini analysis and explicit safety rules. It is an educational decision-support experiment requiring human review.
+
+| Review path | What to inspect |
+| --- | --- |
+| [ML baseline](backend/ml/baseline.py) | How incident text is split and transformed with TF-IDF before logistic regression |
+| [Guardrails](backend/safety/guardrails.py) | How rules affect the final decision |
+| [Guardrail tests](tests/test_guardrails.py) | Which cases the implementation checks |
+| [Companion demo](https://github.com/PranavGitJeyan/SentinelSIF) | Screenshots, a sample report and feedback collection |
+
+**Evaluation boundary.** Proxy and synthetic incidents help test the workflow. Performance on operational reports remains an open question. A useful next evaluation would compare missed high-risk incidents across the baseline, Gemini and the combined system.
 
 > **Oil India Limited — Enterprise HSE Decision Support Platform**  
 > *"AI/NLP Engine to Detect Serious Injury & Fatality (SIF) Precursors in OIL’s Unsafe-Act/Unsafe-Condition and Near-Miss Reports."*
