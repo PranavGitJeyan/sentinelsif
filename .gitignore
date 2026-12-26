@@ -1,3 +1,15 @@
 __pycache__/
 *.pyc
 *.pyo
+
+# Local databases and journals
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Local environment settings
+.env
+.env.local
